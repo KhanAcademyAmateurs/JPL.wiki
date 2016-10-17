@@ -2,6 +2,11 @@ The `p` operator explicitly prints out its input, without a trailing newline.
 
 Category: **BROKEN**
 
+Syntax:
+```
+p <String|TEXT>
+```
+
 Example:
 ```
 > p \Hello,World!
